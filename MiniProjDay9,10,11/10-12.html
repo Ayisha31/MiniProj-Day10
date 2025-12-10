@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java</title>
+    
+    
+</head>
+<body style="background-color: deepskyblue;">
+
+    <h1>Task 1 - Change the background color of the page using a button click.</h1>
+
+    <button onclick="document.body.style.background='pink'">Change BG</button>
+
+
+    <h1>Task 2 -  Change the text of a paragraph using a button.</h1>
+
+    <p id="p1">Welcome to VTS</p>
+    <button onclick="document.getElementById('p1').innerHTML='Happy Learning VTS'">Change Text</button>
+
+    <h1>Task 3 - Hide and show an element using a toggle button.  </h1>
+
+    <!-- <p id="box">This is visible</p>
+    <button onclick="box.style.display = box.style.display=='none'?'block':'none'">Toggle</button> -->
+
+    <p id="msg">Hello!</p>
+
+    <button id="btn">Hide/Show</button>
+
+    <script>
+    btn.onclick = () => {
+    msg.style.display = msg.style.display === "none" ? "block" : "none";
+    };
+</script>
+
+
+    <h1>Task 4 - Create a new list item dynamically.</h1>
+
+    <ul id="myList"><li>Item 1</li></ul>
+    <button onclick="myList.innerHTML += '<li>New Item</li>'">Add Item</button>
+
+    <h1>Task 5 - Remove a specific item from a list.  </h1>
+
+    <ul id="list2">
+    <li id="removeMe">Delete me</li>
+    </ul>
+    <button onclick="document.getElementById('removeMe').remove()">Remove</button>
+
+    <h1>Task 6 - Change the font size of a paragraph when a button is clicked. </h1>
+
+    <p id="text">Resize Me</p>
+    <button onclick="text.style.fontSize='30px'">Big Text</button>
+
+    <h1>Task 7 - Change the text color of all paragraphs using querySelectorAll().</h1>
+
+    <button onclick="document.querySelectorAll('p').forEach(p=>p.style.color='red')">Change Color</button>
+
+    <h1>Task 8 - Add a border to an image when hovered</h1>
+
+    <style>
+    img:hover{
+        border:3px solid #f60c08;
+    }
+    </style>
+
+    <img src="vil.jpg" width="250">
+
+    <h1>Task 9 - Display an alert message when a button is clicked.</h1>
+
+    <button onclick="alert('Hello!')">Click Me</button>
+
+    <h1>Task 10 - Toggle between two different text contents. </h1>
+
+    <p id="t">Hello</p>
+    <button onclick="t.innerHTML = t.innerHTML=='Hello'?'Welcome':'Hello'">Toggle Text</button>
+
+    <h1>Task 11 - Store and retrieve a username using LocalStorage.  </h1>
+    <input id="u" placeholder="Enter name">
+    <button onclick="localStorage.setItem('user', u.value)">Save</button>
+    <button onclick="alert(localStorage.getItem('user'))">Show</button>
+
+    <h1>Task 12 - Save and load dark/light mode settings using LocalStorage.</h1>
+
+    <button onclick="document.body.style.background='black';localStorage.setItem('mode','dark')">Dark</button>
+
+    <button onclick="document.body.style.background='white';localStorage.setItem('mode','light')">Light</button>
+
+    <script>
+        document.body.style.background =  localStorage.getItem('mode')=='dark'?'black':'white';
+    </script>
+
+    <h1>Task 13 - Implement a shopping cart that remembers selected items using  LocalStorage. </h1>
+
+    <button onclick="let cart = JSON.parse(localStorage.getItem('cart')||'[]');cart.push('Item A');localStorage.setItem('cart', JSON.stringify(cart));">Add Item A</button>
+
+    <button onclick="alert(localStorage.getItem('cart'))">Show Cart</button>
+
+
+    <h1>Task 14 - Store and retrieve session-based login status using SessionStorage.</h1>
+
+    <button onclick="sessionStorage.setItem('login','true')">Login</button>
+    <button onclick="alert(sessionStorage.getItem('login'))">Check</button>
+
+    <h1>Task 15 - Save form input values temporarily in SessionStorage and restore on page reload.</h1>
+<!-- 
+    <input id="name" onkeyup="sessionStorage.setItem('n',this.value)">
+    <script>
+        name.value = sessionStorage.getItem('n') || "";
+    </script> -->
+
+    <input id="box" placeholder="Type something">
+
+    <script>
+    // restore value
+    box.value = sessionStorage.getItem("boxValue");
+
+    // save value
+    box.oninput = () => sessionStorage.setItem("boxValue", box.value);
+    </script>
+
+
+    <h1>Task 16 - Store last visited page in LocalStorage and display it on the next visit.</h1>
+
+   <p id="show"></p>
+
+    <script>
+    // show last page
+    show.innerText = localStorage.getItem("page");
+
+    // save current page
+    localStorage.setItem("page", location.href);
+    </script>
+
+
+    <h1>Task 17 - Implement a simple click counter using LocalStorage.</h1>
+
+    <button onclick="
+    let c = Number(localStorage.getItem('count')||0) + 1;localStorage.setItem('count', c);alert(c);">Click</button>
+
+    <h1>Task 18 - Save and retrieve a to-do list using LocalStorage with JSON. </h1>
+
+    <button onclick="
+    let list = JSON.parse(localStorage.getItem('todo')||'[]');list.push('Task');localStorage.setItem('todo', JSON.stringify(list));">Add Task</button>
+
+    <button onclick="alert(localStorage.getItem('todo'))">Show</button>
+
+    <h1>Task 19 - Convert a JavaScript object to a JSON string using JSON.stringify() and store it. </h1>
+    <script>
+    // object
+    let student = { name: "Ali", age: 18 };
+
+    // convert object → JSON string
+    let data = JSON.stringify(student);
+
+    // store it
+    localStorage.setItem("studentInfo", data);
+    0</script>
+
+    <h1>Task 20 - Convert a JSON string back to a JavaScript object using JSON.parse() and use it.</h1>
+
+    <script>
+    let jsonStr = '{"name":"Ali","age":25}';   // JSON string
+
+    let obj = JSON.parse(jsonStr);            // Convert to JS object
+
+    document.write("Name: " + obj.name + "<br>");
+    document.write("Age: " + obj.age);
+</script>
+
+    
+</body>
+</html>

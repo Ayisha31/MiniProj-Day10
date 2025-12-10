@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Project Day 9</title>
+
+    
+<h1>Task 1 - Designing a Photo Gallery</h1>
+
+    <style>
+
+        .gallery
+         {
+            width: 90%;
+            max-width: 1000px;
+            margin: 20px auto;
+            display: grid;
+            gap: 10px;
+            grid-template-columns: repeat(2, 1fr); 
+        }
+
+  
+    .gallery img 
+    {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 6px;
+        transition: 0.3s;
+        filter: grayscale(0);
+    }
+
+
+    .gallery img:hover 
+    {
+        transform: scale(1.05);
+        filter: grayscale(100%);
+        
+    }
+
+</style>
+
+</head>
+<body>
+
+<h2>Designing a Photo Gallery</h2>
+
+<div class="gallery">
+    <img src="bell.webp">
+    <img src="pair-lovebirds-perched-together-branch-surrounded-by-delicate-cherry-blossom-petals_149301-20617.jpg">
+    <img src="desktop-wallpaper-blue-abstract-fairy-page-1-fairy-purple-abstract.jpg">
+    <img src="bell1.webp">
+    <img src="fish.png">
+    <img src="download.jpg">
+</div>
+
+    
+<h1>Task 2  - Pricing Table</h1>
+
+<style>
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    /* background: #333; */
+}
+
+.header {
+    background: #444;
+    padding: 25px;
+    text-align: center;
+}
+
+.header h1 {
+    color: white;
+    font-size: 32px;
+}
+
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 40px 0;
+}
+
+.card {
+    background: white;
+    width: 260px;
+    border-radius: 10px;
+    text-align: center;
+    padding-bottom: 20px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.2);
+}
+
+.card-header {
+    background: #222;
+    color: white;
+    padding: 15px;
+    font-size: 20px;
+    border-radius: 10px 10px 0 0;
+}
+
+.price {
+    color: #00a651;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    line-height: 1.8;
+    margin: 0 0 20px 0;
+}
+
+button {
+    background: #00a651;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: white;
+}
+
+</style>
+
+
+<body>
+
+    
+
+<div class="header">
+    <h1>Pricing Plans</h1>
+</div>
+
+<div class="pricing-container">
+
+    <div class="card">
+        <div class="card-header">Basic</div>
+        <p class="price">₹999/month</p>
+        <ul>
+            <li>✓ 10GB Storage</li>
+            <li>✓ Email Support</li>
+            <li>✖ Custom Domain</li>
+        </ul>
+        <button>Choose Plan</button>
+    </div>
+
+    <div class="card">
+        <div class="card-header">Standard</div>
+        <p class="price">₹1999/month</p>
+        <ul>
+            <li>✓ 50GB Storage</li>
+            <li>✓ Priority Support</li>
+            <li>✓ Custom Domain</li>
+        </ul>
+        <button>Choose Plan</button>
+    </div>
+
+    <div class="card">
+        <div class="card-header">Premium</div>
+        <p class="price">₹2999/month</p>
+        <ul>
+            <li>✓ Unlimited Storage</li>
+            <li>✓ 24/7 Support</li>
+            <li>✓ Custom Domain & Analytics</li>
+        </ul>
+        <button>Choose Plan</button>
+    </div>
+
+</div>
+
+<footer>
+    © 2025 Pricing Table. All rights reserved.
+</footer>
+
+
+<h1>Task 3 - Photo Gallery </h1>
+<style>
+
+body {
+    font-family: Arial;
+    background: #f7f7f7;
+    padding: 20px;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.gallery1 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.item {
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.item img {
+    width: 100%;
+    border-radius: 6px;
+}
+</style>
+
+
+<body>
+
+<h2 class="title">Photo Gallery</h2>
+
+<div class="gallery1">
+
+    <div class="item">
+        <img src="nat (2).jpg" alt="">
+        <p>Beautiful View</p>
+    </div>
+
+    <div class="item">
+        <img src="desktop-wallpaper-lovely-beautiful-birds-butterfly-and-butterfly.jpg" alt="">
+        <p>Butterfly</p>
+    </div>
+
+    <div class="item">
+        <img src="purple-roses-falling-rain-wallpaper-preview.jpg" alt="">
+        <p>Nature</p>
+    </div>
+
+    <div class="item">
+        <img src="but.jpg" alt="">
+        <p>Butterfly1</p>
+    </div>
+
+</div>
+
+<h1>Task 4 - Dashboard</h1>
+<style>
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f5f5f5;
+}
+
+.top-header {
+    background: #333;
+    color: white;
+    padding: 15px 20px;
+    font-size: 22px;
+}
+
+
+.container {
+    display: flex;
+}
+
+
+.sidebar {
+    width: 200px;
+    background: #1f1f1f;
+    color: white;
+    min-height: 100vh;
+    padding-top: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    padding: 15px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.sidebar li:hover {
+    background: #333;
+}
+
+
+.content {
+    flex: 1;
+    padding: 20px;
+}
+
+.grid {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+/* Cards */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    font-size: 18px;
+}
+ </style>
+
+
+<body>
+
+<!-- Top Header -->
+<header class="top-header">
+    <h1>Dashboard</h1>
+</header>
+
+<!-- Main Container -->
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <ul>
+            <li>🏠 Home</li>
+            <li>📊 Analytics</li>
+            <li>⚙️ Settings</li>
+            <li>🚪 Logout</li>
+        </ul>
+    </aside>
+
+    <!-- Dashboard Content -->
+    <main class="content">
+        <h2>Welcome to the Dashboard</h2>
+        <p>This is a responsive dashboard layout using CSS Grid.</p>
+
+        <div class="grid">
+            <div class="card">📈 Sales Report</div>
+            <div class="card">👥 User Statistics</div>
+            <div class="card">💰 Revenue</div>
+        </div>
+    </main>
+
+</div><br><br>
+
+<h2>Task 5 - Magazine Layout</h2>
+
+<style>
+    body{
+        margin: 0;
+        font-family: Arial;
+    }
+
+    /* MAIN GRID */
+    .container1{
+        display: grid;
+        grid-template-columns: 1fr 300px;
+        grid-template-areas: 
+            "header header"
+            "main sidebar"
+            "footer footer";
+        grid-column-gap: 20px;
+        padding: 20px;
+    }
+
+    header{
+        grid-area: header;
+        background: #222;
+        color: #fff;
+        padding: 20px;
+        text-align: center;
+        font-size: 24px;
+        border-radius: 8px;
+    }
+
+    main{
+        grid-area: main;
+        background: #f2f2f2;
+        padding: 20px;
+        border-radius: 8px;
+    }
+
+    aside{
+        grid-area: sidebar;
+        background: #ddd;
+        padding: 20px;
+        border-radius: 8px;
+    }
+
+    footer{
+        grid-area: footer;
+        background: #444;
+        color: #fff;
+        padding: 20px;
+        text-align: center;
+        border-radius: 8px;
+    }
+
+    /* ARTICLE GRID INSIDE MAIN */
+    .articles{
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .article{
+        background: white;
+        padding: 15px;
+        border-radius: 6px;
+        box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+    /* RESPONSIVE */
+    @media(max-width: 768px){
+        .container{
+            grid-template-columns: 1fr;
+            grid-template-areas:
+                "header"
+                "main"
+                "sidebar"
+                "footer";
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container1">
+
+    <header>📘 Magazine Weekly – Featured Story</header>
+
+    <main>
+        <h2>Cricket</h2>
+        <p><b>Cricket</b> is a bat-and-ball sport played between two teams of 11 on a large oval field with a central 22-yard pitch, where one team bats to score runs while the other bowls and fields to get batters out (take wickets). Key actions involve batters hitting a leather ball with a willow bat to score runs by running between wickets, while bowlers deliver the ball, aiming to hit the stumps (three wooden posts topped with bails).</p>
+
+        <h3>More Players</h3>
+        <div class="articles">
+            <div class="article"><b>Sachin Tendulkar</b>, the "Master Blaster," is a legendary Indian cricketer widely considered one of the greatest batsmen ever, famous for holding records like most runs and 100 international centuries, debuting at 16, and being the first to score an ODI double century.</div>
+            <div class="article"><b>MS Dhoni</b> is a legendary Indian cricketer, former captain, wicketkeeper-batsman known as "Captain Cool" for his calm demeanor and tactical genius, leading India to historic wins like the 2011 ODI World Cup and 2007 T20 World Cup, famed for his finishing skills, helicopter shot.</div>
+            <div class="article"><b>Virat Kohli</b> is an Indian international cricketer, widely considered one of the greatest batsmen of the 21st century, known for his aggressive style, incredible fitness, and exceptional run-scoring ability, earning nicknames like "King Kohli" and "Run Machine," and serving.</div>
+            <div class="article"><b>Brett Lee</b> is a legendary Australian fast bowler, famous for his extreme pace (often over 150 km/h), aggressive style, and contributions to Australia's dominant cricket era, including a 2003 World Cup win; he was a complete bowler with lethal outswing and reverse swing.. </div>
+        </div>
+    </main>
+
+    <aside>
+        <h3>Sidebar</h3>
+        <p>Latest Updates, Ads, News, etc.</p>
+    </aside>
+
+    <footer>© 2025 Magazine Layout</footer>
+
+</div><br>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Team & Portfolio</title>
+
+    <!-- Task 6  -->
+    <style>
+        h2{
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .team-container1 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+            margin-top: 40px;
+            font-size: smaller;
+        }
+        .member {
+            background: white;
+            padding: 15px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 0 5px #ccc;
+        }
+        .member img{
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+        }
+        .name{
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        .role{
+            color: rgb(157, 39, 39);
+            font-size: 14px;
+        }
+        a{
+            text-decoration: none;
+            font-size: 18px;
+            color: #444;
+            transition: 0.3s;
+        }
+
+        /* Task 7  */
+        .grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:15px;
+        }
+        .card{
+            position:relative;
+            overflow:hidden;
+            border-radius:10px;
+        }
+        .card img{
+            width:100%;
+            height:200px;
+            object-fit:cover;
+        }
+        .overlay{
+            position:absolute;
+            inset:0;
+            background:rgba(0,0,0,0.6);
+            color:#fff;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            opacity:0;
+            transition:.3s;
+        }
+        .card:hover .overlay{
+            opacity:1;
+        }
+    </style>
+
+</head>
+<body>
+
+<!-- Task 6 -->
+<h2>Task 6 - Team Members Grid</h2>
+
+<div class="team-container1">
+
+    <div class="member">
+        <img src="g1.jpg">
+        <p class="name">Sameeha</p>
+        <p class="role">Python Developer</p>
+        <a href="#">🌐</a>
+        <a href="#">🐦</a>
+        <a href="#">📘</a>
+    </div>
+
+    <div class="member">
+        <img src="g2.jpg">
+        <p class="name">Zara</p>
+        <p class="role">Software Developer</p>
+        <a href="#">🌐</a>
+        <a href="#">🐦</a>
+        <a href="#">📘</a>
+    </div>
+
+    <div class="member">
+        <img src="g3.jpg">
+        <p class="name">Haniya</p>
+        <p class="role">Java Developer</p>
+        <a href="#">🌐</a>
+        <a href="#">🐦</a>
+        <a href="#">📘</a>
+    </div>
+
+    <div class="member">
+        <img src="b1.png">
+        <p class="name">Ansari</p>
+        <p class="role">HTML Developer</p>
+        <a href="#">🌐</a>
+        <a href="#">🐦</a>
+        <a href="#">📘</a>
+    </div>
+
+    <div class="member">
+        <img src="b2.jpg">
+        <p class="name">Syed Mubarak</p>
+        <p class="role">CSS Developer</p>
+        <a href="#">🌐</a>
+        <a href="#">🐦</a>
+        <a href="#">📘</a>
+    </div>
+
+    <div class="member">
+        <img src="b3.jpg">
+        <p class="name">Aahil</p>
+        <p class="role">Bootstrap Developer</p>
+        <a href="#">🌐</a>
+        <a href="#">🐦</a>
+        <a href="#">📘</a>
+    </div>
+
+</div>
+
+<br><br>
+
+<!-- Task 7 -->
+<h2>Task 7 - Portfolio Showcase</h2>
+
+<div class="grid">
+  <div class="card">
+    <img src="p1.jpeg" />
+    <div class="overlay">Tech Gadjet Showcase</div>
+  </div>
+
+  <div class="card">
+    <img src="p2.jpeg" />
+    <div class="overlay">Create a Website</div>
+  </div>
+
+  <div class="card">
+    <img src="p3.jpeg" />
+    <div class="overlay">College Website</div>
+  </div>
+
+  <div class="card">
+    <img src="p4.jpeg" />
+    <div class="overlay">Food Ordering Service</div>
+  </div>
+
+  <div class="card">
+    <img src="p5.jpeg" />
+    <div class="overlay">Movie Booking Page</div>
+  </div>
+
+  <div class="card">
+    <img src="p6.jpeg" />
+    <div class="overlay">Online Course Registration</div>
+  </div>
+</div>
+<br><br>
+
+<h2>Task 8 - Product Feature Grid</h2>
+
+<style>
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 15px;
+}
+.box {
+  padding: 15px;
+  background: #fff;
+  text-align: center;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+.icon {
+  font-size: 30px;
+}
+</style>
+</head>
+<body>
+
+<h2 style="text-align:center;">Product Features</h2>
+
+<div class="grid">
+
+  <div class="box">
+    <div class="icon">⚡</div>
+    <h3>Fast</h3>
+    <p>Quick performance.</p>
+  </div>
+
+  <div class="box">
+    <div class="icon">🔒</div>
+    <h3>Secure</h3>
+    <p>Safe data.</p>
+  </div>
+
+  <div class="box">
+    <div class="icon">📱</div>
+    <h3>Responsive</h3>
+    <p>Works on all devices.</p>
+  </div>
+
+  <div class="box">
+    <div class="icon">☁️</div>
+    <h3>Cloud</h3>
+    <p>Online storage.</p>
+  </div>
+
+</div>
+
+</body>
+</html>
+
